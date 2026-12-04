@@ -7,5 +7,5 @@ metadata:
   name: test-1
 spec:
   containers:
-  - image: nginx
+  - image: us-docker.pkg.dev/google-samples/containers/gke/gb-frontend:v5
     name: test-1
