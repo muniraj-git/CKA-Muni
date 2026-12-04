@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: test-1
+    env: prod
+  name: test-1
+spec:
+  containers:
+  - image: nginx
+    name: test-1
