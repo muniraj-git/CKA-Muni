@@ -17,5 +17,5 @@ spec:
       name: test-pods
     spec:
       containers:
-        - image: us-docker.pkg.dev/google-samples/containers/gke/gb-frontend:v5
+        - image: nginx
           name: test-1
