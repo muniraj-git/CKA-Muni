@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: frontend-pod
+  labels:
+    env: frontend
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      env: frontend
+  template:
+    metadata:
+      labels:
+        run: test-1
+        env: frontend
+      name: test-pods
+    spec:
+      containers:
+        - image: nginx
+          name: test-1
