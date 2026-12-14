@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app-with-log-sidecar
+  labels:
+    run: app
+    tier: frontend
+spec:
+  containers: 
+  - name: app
+    image: nginx
+    ports:
+    - containerPort: 80
+    volumeMounts:
+    - name: shared-logs
+      mountPath: /var/log/nginx
+
+  - name: sidecar
+    image: busybox
+    command: ['sh', '-c', 'tail -f /logs/access.log']
+    volumeMounts:
+    - name: shared-logs
+      mountPath: /logs
+  
+  volumes:
+  - name: shared-logs
+    emptyDir: {}
