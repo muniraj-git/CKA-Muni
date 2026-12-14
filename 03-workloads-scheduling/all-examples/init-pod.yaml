@@ -29,4 +29,4 @@ spec:
 
   volumes: 
   - name: shared-data
-    emptyDit: {}
+    emptyDir: {}
