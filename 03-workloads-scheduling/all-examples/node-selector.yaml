@@ -8,6 +8,7 @@ metadata:
 spec:
   nodeSelector:
     size: medium
+    app: blue
   containers:
   - image: nginx
     name: app
