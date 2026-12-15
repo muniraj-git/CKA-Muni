@@ -11,7 +11,7 @@ spec:
         nodeSelectorTerms:
         - matchExpressions:
           - key: region
-            operator: Exists
+            operator: DoesNotExist
   containers:
   - image: nginx
     name: test-5
