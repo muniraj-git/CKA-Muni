@@ -2,8 +2,8 @@ apiVersion: v1
 kind: Pod
 metadata:
   labels:
-    run: test-4
-  name: test-4
+    run: test-5
+  name: test-5
 spec:
   affinity:
     nodeAffinity:
@@ -15,5 +15,5 @@ spec:
             operator: Exists
   containers:
   - image: nginx
-    name: test-4
+    name: test-5
 
