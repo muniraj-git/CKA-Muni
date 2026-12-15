@@ -2,8 +2,8 @@ apiVersion: v1
 kind: Pod
 metadata:
   labels:
-    run: test-3
-  name: test-3
+    run: test-4
+  name: test-4
 spec:
   affinity:
     nodeAffinity:
