@@ -5,13 +5,13 @@ metadata:
     run: test-5
   name: test-5
 spec:
- affinity:
-  nodeAffinity:
-    requiredDuringSchedulingIgnoredDuringExecution:
-      nodeSelectorTerms:
-      - matchExpressions:
-        - key: region
-          operator: Exists
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: region
+            operator: Exists
   containers:
   - image: nginx
     name: test-5
