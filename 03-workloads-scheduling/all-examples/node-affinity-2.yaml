@@ -17,5 +17,5 @@ spec:
             - medium  
   containers:
   - image: nginx
-    name: test-2
+    name: test-3
 
