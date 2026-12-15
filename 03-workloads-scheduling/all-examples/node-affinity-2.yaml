@@ -2,8 +2,8 @@ apiVersion: v1
 kind: Pod
 metadata:
   labels:
-    run: test-2
-  name: test-2
+    run: test-3
+  name: test-3
 spec:
   affinity:
     nodeAffinity:
@@ -11,10 +11,10 @@ spec:
       - weight: 1
         preference:
           matchExpressions:
-          - key: disktype
-            operator: In
+          - key: size
+            operator: NotIn
             values:
-            - ssd  
+            - medium  
   containers:
   - image: nginx
     name: test-2
